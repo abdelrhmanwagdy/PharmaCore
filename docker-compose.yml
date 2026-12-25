@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: pharmacore-postgres
+    environment:
+      POSTGRES_DB: pharmacore
+      POSTGRES_USER: pharmacore
+      POSTGRES_PASSWORD: pharmacore
+    ports:
+      - "5432:5432"
+    volumes:
+      - pharmacore-pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pharmacore -d pharmacore"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pharmacore-pgdata:

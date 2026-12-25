@@ -1,0 +1,19 @@
+<header class="app-header">
+  <h1 class="app-title">{{ 'app.name' | transloco }}</h1>
+  <p-button
+    [label]="'app.switchLanguage' | transloco"
+    icon="pi pi-globe"
+    severity="secondary"
+    [outlined]="true"
+    (onClick)="language.toggle()"
+  />
+</header>
+
+<main class="app-main">
+  <p class="app-tagline">{{ 'app.tagline' | transloco }}</p>
+  <p class="server-status" [attr.data-status]="server.status()">
+    <i class="pi pi-server"></i>
+    {{ 'server.' + server.status() | transloco }}
+  </p>
+  <router-outlet />
+</main>

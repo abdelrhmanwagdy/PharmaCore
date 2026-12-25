@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "PharmaCore",
+    "tagline": "Pharmacy management system",
+    "switchLanguage": "العربية"
+  },
+  "server": {
+    "checking": "Checking server connection...",
+    "up": "Server connected",
+    "down": "Server unavailable"
+  }
+}

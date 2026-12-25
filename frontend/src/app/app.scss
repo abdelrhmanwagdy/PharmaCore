@@ -1,0 +1,31 @@
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-block-end: 1px solid var(--p-content-border-color);
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.app-main {
+  padding: 1.5rem;
+}
+
+.server-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  &[data-status='up'] {
+    color: var(--p-green-600);
+  }
+
+  &[data-status='down'] {
+    color: var(--p-red-600);
+  }
+}
